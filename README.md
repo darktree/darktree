@@ -1,4 +1,4 @@
-
+>!WORK IN PROGRESS | WARRIOR CATS THEMED GITHUB
 <div align="center">
 
 # ♧ SHADOWCLAN ♧
@@ -59,7 +59,8 @@
 </div>
 <div align="center">
 
-<img width="400" height="30" alt="tumblr_867b3f43b02b143a6f1ad0ec002514fd_0ee0c26f_400" src="https://github.com/user-attachments/assets/d77fe2bb-073c-49e9-87e2-9a2bd766df4a" />
+<img width="400" height="33" alt="tumblr_09ca4a7f1766e56643028872f34d137e_d76ba623_400" src="https://github.com/user-attachments/assets/cbe4f46c-fc28-4364-92ca-4f6e3578bae2" />
+
 
 𖤣𖥧𖡼.𖤣𖥧
 

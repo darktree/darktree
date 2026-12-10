@@ -64,4 +64,111 @@
 
 **LOYAL TO SHADOWCLAN**
 
+
+<details>
+  <summary> The Warrior Code, for those interested.</summary>
+1. Defend your Clan, even with your life. You may have friendships with cats from the other Clans, but your loyalty must remain to your Clan, as one day you may meet them in battle.
+  <br>
+2. Do not hunt or trespass on another Clan’s territory.
+  <br>
+  3. Elders and kits must be fed before apprentices and warriors. Unless they have permission, apprentices may not eat until they have hunted to feed the elders.
+  <br>
+  4. Prey is killed only to be eaten. Give thanks to StarClan for its life.
+  <br>
+  5. A kit must be at least six moons old to become an apprentice.
+  <br>
+  6. Newly appointed warriors will keep a silent vigil for one night after receiving their
+warrior name.
+  <br>
+  7.  A cat cannot be made deputy without having mentored at least one apprentice.
+  <br>
+  8. The deputy will become Clan leader when the leader dies or retires.
+  <br>
+  9. After the death or retirement of the deputy, the new deputy must be chosen
+before moonhigh.
+  <br>
+  10. A gathering of all four Clans is held at the full moon during a truce that lasts for the night. There shall be no fighting among Clans at this time.
+  <br>
+  11. Boundaries must be checked and marked daily. Challenge all trespassing cats.
+  <br>
+  12. No warrior may neglect a kit in pain or in danger, even if that kit is from a different Clan.
+  <br>
+  13. The word of the Clan leader is the warrior code.
+  <br>
+  14. An honorable warrior does not need to kill other cats to win his battles, unless they are outside the warrior code or it is necessary for self-defense.
+  <br>
+  15. A warrior rejects the soft life of a kittypet.
+</details>
+
+<details>
+  <summary> *Terms used by cats in the WACA universe.</summary>
+  Catspeak: Humanspeak
+
+Crow-food: rotting food
+
+Fox dung: an insult; stronger offense than mouse-brain
+
+Fresh-kill: recently killed prey
+
+Gatherings: a meeting that the Clans hold in peace at every full moon
+
+Greencough: severe chest infection, which can be fatal in elders and young kits
+
+Greenleaf: summer
+
+Greenleaf Twolegplace: a place where humans visit only in the summer (a campsite, resort, etc.)
+
+Halfbridge: a dock
+
+Horseplace: fields and stables near the lake where half-tamed cats live
+
+Housefolk: a house cat’s word for its humans
+
+Kittypet: a house cat
+
+Leaf-bare: winter
+
+Leaf-fall: fall/autumn
+
+Loner:cat that lives peacefully on its own in one place but doesn’t defend its territory
+
+Monster: usually refers to human machines such as cars and bulldozers
+
+Moonhigh: the time of night when the moon is at its highest–often midnight
+
+Mouse-brained: not very smart
+
+Mouse dung: an insult; stronger than mouse-brain, but less offensive than fox dung
+
+Newleaf: spring
+
+Nofurs: another word for humans
+
+One moon: one month (half-moon = two weeks, quarter-moon = one week)
+
+Rogue: a potentially hostile cat who lives outside the Clans and never spends too long in one place
+
+Sharing tongues: term used to describe cats grooming each other
+
+Silverpelt: the Milky Way
+
+Sun-drown-place: the sea to the west, where the sun sets
+
+Sunhigh: noon
+
+Thunderpath: a road
+
+Tree-eater: bulldozer
+
+Twoleg nest: a human house
+
+Twolegplace: a human town
+
+Twolegs: the Clans’ word for humans
+
+Upwalkers: another word for humans
+
+Whitecough: mild chest infection
+</details>
+
 </div>

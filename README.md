@@ -2,14 +2,12 @@
 <div align="center">
 
 # ♧ SHADOWCLAN ♧
-
 *You've entered ShadowClan territory.*
 
 <img width="400" height="49" alt="tumblr_75fb56d81eda378819575a5b3762d160_dd7b360b_400" src="https://github.com/user-attachments/assets/90679849-aa8e-42aa-b772-4f2fd87717a6" />
-
-
+<br>
+<br>
 <img width="400" height="33" alt="tumblr_109c7fccb46ce57b0acd28903790510c_bff32bfa_400" src="https://github.com/user-attachments/assets/bb5c1f69-c285-4e06-8bb3-e1139fe989db" />
-
 </div>
 <div align="left">
 

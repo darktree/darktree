@@ -46,7 +46,7 @@
 <table>
   <tr>
     <td>
-      <img src="https://github.com/user-attachments/assets/8d104ce7-7a8f-4788-9805-6d5638ec44f0" width="200" alt="Description">
+      <img src="https://github.com/user-attachments/assets/3716e6ca-4d0b-471c-b324-29b03a37e015" width="200" alt="Description">
     </td>
     <td bgcolor="#17291E">
       <strong>More</strong><br>

@@ -1,7 +1,7 @@
 >!WORK IN PROGRESS | WARRIOR CATS THEMED GITHUB
 <div align="center">
 
-# ♧ SHADOWCLAN ♧
+# ♧ 𝚂𝙷𝙰𝙳𝙾𝚆𝙲𝙻𝙰𝙽 ♧
 *You've entered ShadowClan territory.*
 
 <img width="400" height="49" alt="tumblr_75fb56d81eda378819575a5b3762d160_dd7b360b_400" src="https://github.com/user-attachments/assets/90679849-aa8e-42aa-b772-4f2fd87717a6" />
